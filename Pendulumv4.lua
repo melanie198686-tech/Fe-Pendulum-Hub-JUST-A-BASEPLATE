@@ -70,6 +70,10 @@ ScriptsTab:NewButton("Bat", "hit people with a bat.", function()
 	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/Fe-Pendulum-Hub-JUST-A-BASEPLATE/refs/heads/main/bat.lua"))()
 end)
 
+ScriptsTab:NewButton("Gentleman killbot", "ye sigma.", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/Fe-Pendulum-Hub-JUST-A-BASEPLATE/refs/heads/main/gentleman%20killbot.lua"))()
+end)
+
 -- Credits
 
 CreditsTab:NewLabel("Credits to Tescalus#3758 for making the entire hub")
