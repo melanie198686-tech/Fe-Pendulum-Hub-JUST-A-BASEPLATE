@@ -16,14 +16,18 @@ local Players = game:GetService("Players")
 -- Settings
 
 Settings:NewButton("Fling", "Flings people.", function()
-	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/Tescalus/Evolution-Hub/main/Neptunia.lua"))()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Touchfling.lua"))()
 end)
 
 -- Script Buttons
 
 ScriptsTab:NewSearchBar()
-ScriptsTab:NewButton("Neko v4", "Yesirrr.", function()
-	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/Tescalus/Evolution-Hub/main/Neptunia.lua"))()
+ScriptsTab:NewButton("Neko", "Yesirrr.", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/Fe-Pendulum-Hub-JUST-A-BASEPLATE/refs/heads/main/Neko.lua"))()
+end)
+
+ScriptsTab:NewButton("Killbot V2", "boom kablow.", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/Fe-Pendulum-Hub-JUST-A-BASEPLATE/refs/heads/main/killbotv2.lua"))()
 end)
 
 -- Credits
