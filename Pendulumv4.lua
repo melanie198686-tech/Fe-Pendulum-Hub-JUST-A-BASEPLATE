@@ -30,6 +30,10 @@ ScriptsTab:NewButton("Killbot V2", "boom kablow.", function()
 	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/Fe-Pendulum-Hub-JUST-A-BASEPLATE/refs/heads/main/killbotv2.lua"))()
 end)
 
+ScriptsTab:NewButton("Vape", "the vape itself aint fe.", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/Fe-Pendulum-Hub-JUST-A-BASEPLATE/refs/heads/main/vape.lua"))()
+end)
+
 -- Credits
 
 CreditsTab:NewLabel("Credits to Tescalus#3758 for making the entire hub")
