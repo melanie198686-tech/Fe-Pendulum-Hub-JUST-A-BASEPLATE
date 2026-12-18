@@ -34,6 +34,38 @@ ScriptsTab:NewButton("Vape", "the vape itself aint fe.", function()
 	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/Fe-Pendulum-Hub-JUST-A-BASEPLATE/refs/heads/main/vape.lua"))()
 end)
 
+ScriptsTab:NewButton("Cadacus", "the vape itself aint fe.", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/Fe-Pendulum-Hub-JUST-A-BASEPLATE/refs/heads/main/vape.lua"))()
+end)
+
+ScriptsTab:NewButton("Joy", "so tuff.", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/Fe-Pendulum-Hub-JUST-A-BASEPLATE/refs/heads/main/joy.lua"))()
+end)
+
+ScriptsTab:NewButton("Grab knife v3", "get own knife hat.", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/Fe-Pendulum-Hub-JUST-A-BASEPLATE/refs/heads/main/Grab%20knife%20v3.lua"))()
+end)
+
+ScriptsTab:NewButton("Darht vader", "get self laser hat.", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/Fe-Pendulum-Hub-JUST-A-BASEPLATE/refs/heads/main/darth%20vader.lua"))()
+end)
+
+ScriptsTab:NewButton("Xester", "yea card master.", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/Fe-Pendulum-Hub-JUST-A-BASEPLATE/refs/heads/main/xester.lua"))()
+end)
+
+ScriptsTab:NewButton("Master chief", "ratattaa.", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/Fe-Pendulum-Hub-JUST-A-BASEPLATE/refs/heads/main/masterchief.lua"))()
+end)
+
+ScriptsTab:NewButton("sans", "sigma boy.", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/Fe-Pendulum-Hub-JUST-A-BASEPLATE/refs/heads/main/sans.lua"))()
+end)
+
+ScriptsTab:NewButton("chips", "hit people with chips.", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/Fe-Pendulum-Hub-JUST-A-BASEPLATE/refs/heads/main/chips.lua"))()
+end)
+
 -- Credits
 
 CreditsTab:NewLabel("Credits to Tescalus#3758 for making the entire hub")
